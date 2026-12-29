@@ -1,6 +1,6 @@
 {
   "name": "@itchyny/s3-cache-action",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Cache files to Amazon S3",
   "author": "itchyny <itchyny@cybozu.co.jp>",
   "license": "MIT",
@@ -36,21 +36,21 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/glob": "^0.7.0",
-    "@aws-sdk/client-s3": "^3.1057.0",
-    "@aws-sdk/lib-storage": "^3.1057.0",
-    "tar": "^7.5.22",
+    "@aws-sdk/client-s3": "^3.1179.0",
+    "@aws-sdk/lib-storage": "^3.1179.0",
+    "tar": "^8.0.2",
     "tmp": "^0.2.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.1",
+    "@biomejs/biome": "^2.6.9",
     "@types/jest": "^30.0.0",
-    "@types/node": "^25.9.1",
+    "@types/node": "^25.9.12",
     "@types/tmp": "^0.2.6",
-    "@vercel/ncc": "^0.38.4",
+    "@vercel/ncc": "^0.45.0",
     "aws-sdk-client-mock": "^4.1.0",
     "aws-sdk-client-mock-jest": "^4.1.0",
-    "jest": "^30.4.2",
-    "ts-jest": "^29.4.11",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }
